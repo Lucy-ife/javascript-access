@@ -1,0 +1,1 @@
+let inventory=[{id:101,name:"mechanical keyboard",price:5000,tags:["gaming","peripheral","computer"]}]
